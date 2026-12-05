@@ -1,41 +1,29 @@
-# 💫 About Me:
-<p align="center">
-¡Hola! Soy un desarrollador apasionado por crear experiencias interactivas y soluciones digitales bien pensadas. Mi experiencia abarca desde C, C++, Python y JavaScript, hasta tecnologías web como HTML, CSS y PHP, además de bases de datos como PostgreSQL y MySQL. También he explorado herramientas de inteligencia artificial como ChatGPT y Copilot para potenciar mi flujo de trabajo.<br><br>Me encanta trabajar en proyectos que abarcan el desarrollo de juegos, la creación de páginas web dinámicas y hasta clones de aplicaciones populares como Twitter y YouTube. Mi objetivo a largo plazo es convertirme en un desarrollador fullstack y, eventualmente, profundizar en el desarrollo de videojuegos.<br><br>Soy meticuloso en mi código: me preocupo por mantenerlo bien documentado y organizado, siempre buscando maneras de optimizar y mejorar las soluciones que encuentro. Si bien me gusta liderar proyectos, también disfruto cuando los demás aportan sus ideas y habilidades. Valoro el trabajo en equipo y creo que la colaboración y la comunicación son clave para lograr los mejores resultados.<br><br>Fuera del código, me atraen las teorías científicas y el sci-fi. También disfruto desafíos físicos y mentales que me mantengan enfocado y motivado en diferentes contextos. ¡Siempre estoy listo para aprender y enfrentar nuevos retos!<br><br>
-<b> <i>NaN is not a NaN</i> (atte. JavaScript)</b><br>
-
-<img src = "https://github.com/user-attachments/assets/91695342-d936-49c9-b7e3-0a3efe5e1e32">
-</p>
-
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/juniormiguel.lara) 
-
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=plastic&logo=latex&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=plastic&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![GithubPages](https://img.shields.io/badge/github%20pages-121013?style=plastic&logo=github&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=plastic&logo=django&logoColor=white) ![DjangoREST](https://img.shields.io/badge/DJANGO-REST-ff1709?style=plastic&logo=django&logoColor=white&color=ff1709&labelColor=gray) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=plastic&logo=apache&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=plastic&logo=mariadb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=plastic&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=plastic&logo=sqlite&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=plastic&logo=figma&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=plastic&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=plastic&logo=Matplotlib&logoColor=black) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=plastic&logo=gitlab&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=plastic&logo=postman&logoColor=white)
-
-# 🦾 Skills:
-<p align="left">
-<a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" width="36" height="36" alt="C++" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a><a href="https://www.php.net/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/php-colored.svg" width="36" height="36" alt="PHP" /></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a><a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" width="36" height="36" alt="C" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode.svg" width="36" height="36" alt="VS Code" /></a><a href="https://www.sublimetext.com/index2" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sublimetext.svg" width="36" height="36" alt="Sublime Text" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL" /></a><a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="36" height="36" alt="PostgreSQL" /></a><a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" width="36" height="36" alt="Figma" /></a><a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/django-colored.svg" width="36" height="36" alt="Django" /></a><a href="https://www.linux.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/linux-colored.svg" width="36" height="36" alt="Linux" /></a>
-</p>
-
-# 📈 GitHub Metrics:
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=JMLTUnderCode&bg_color=0d1117&color=ffffff&line=00b3ff&point=f9fafa&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-## 📊 GitHub Stats:
-<p align="center">
-  <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api?username=JMLTUnderCode&include_all_commits=true&count_private=true&show_icons=true&line_height=20&theme=neon&hide_border=true" alt="my Github Stats"/> 
- <img width="41%" height="195px" src="https://github-readme-streak-stats.herokuapp.com?user=JMLTUnderCode&theme=neon&hide_border=true"/> </br>
- <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JMLTUnderCode&langs_count=20&include_all_commits=true&count_private=true&layout=compact&hide_border=true&theme=neon" />
-</p>
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=JMLTUnderCode&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### 🔝 Top Contributed Repo
 <div align="center">
-  <img src="https://github-contributor-stats.vercel.app/api?username=JMLTUnderCode&limit=20&theme=neon&combine_all_yearly_contributions=true"/>
+
+# Junior Miguel Lara Torres
+
+**Software Developer | Automations**
+
+Ingeniería en Computación · Universidad Simón Bolívar
+
+[![Sitio](https://img.shields.io/badge/Sitio-jmltundercode.github.io-957B2D?logo=googlechrome&logoColor=white&style=for-the-badge)](https://jmltundercode.github.io/)
+[![Portafolio](https://img.shields.io/badge/Portafolio-Ver%20proyectos-61DAFB?logo=react&logoColor=white&style=for-the-badge)](https://jmltundercode.github.io/portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-jmltundercode-0A66C2?logo=linkedin&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/jmltundercode)
+
 </div>
 
----
-[![](https://visitcount.itsvg.in/api?id=JMLTUnderCode&icon=0&color=0)](https://visitcount.itsvg.in)
+Carta de presentación y portafolio en un solo lugar. Desarrollo software de punta a punta: React y TypeScript en el frontend, Python con Django REST Framework en el backend, y automatizaciones con agentes de IA integrados al flujo de trabajo.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## QR
+
+<img src="https://raw.githubusercontent.com/JMLTUnderCode/JMLTUnderCode.github.io/main/qr-y.svg" alt="QR de jmltundercode.github.io" width="360">
+
+Escanea el código o entra directo a **[jmltundercode.github.io](https://jmltundercode.github.io/)**. Los proyectos, la experiencia y las vías de contacto están en el **[portafolio](https://jmltundercode.github.io/portfolio/)**.
+
+## Habilidades
+
+Python · Django REST Framework · React · TypeScript · Docker · Git y GitHub Actions · pruebas automatizadas · automatizaciones y agentes de IA.
+
+## Contacto
+
+[Correo](mailto:juniormiguel08062@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jmltundercode) · [GitHub](https://github.com/JMLTUnderCode)
